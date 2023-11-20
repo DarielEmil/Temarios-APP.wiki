@@ -4,7 +4,7 @@ En este apartado están establecidas las tecnologías y herramientas a utilizar 
 
 ### Backend
 * `JavaScript`
-* `NodeJs 20.9.0 LTS`
+* `Mongo Atlas`
 * `ExpressJs 4.18.0`
 * `PostgreSQL 16.1`
 ### Frontend
@@ -71,18 +71,4 @@ Si tienes instalado NPM puedes ejecutar el siguiente comando para instalar react
 ```sh
 # Instalar React 18.2.0
 npm install react@18.2.0 react-dom@18.2.0
-```
-## PostgreSQL 
-### Mac OS
-Para instalar el motor de postgreSQL de una versión en especifica ejecuta el siguiente comando:
-```sh
-# Instalación con Homebrew
-brew install postgresql@16.1
-```
-### Ubuntu
-Para instalar el motor de postgreSQL de una versión en especifica ejecuta el siguiente comando:
-```sh
-# Instalación en Ubuntu
-sudo apt-get update
-sudo apt-get install postgresql-16
 ```
